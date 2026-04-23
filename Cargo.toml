@@ -1,0 +1,17 @@
+[package]
+name = "fastq2usam"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+needletail = "0.7.3"
+regex = "1.12"
+crossbeam-channel = "0.5"
+lazy_static = "1.5"
+
+[profile.release]
+strip = true      # Automatically strip symbols from the binary
+opt-level = 3     # Maximum speed optimization
+lto = true        # Link-time optimization (makes it faster and smaller)
+codegen-units = 1 # Better optimization at the cost of slightly longer compile times
