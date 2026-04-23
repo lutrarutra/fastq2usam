@@ -6,6 +6,9 @@
 
 **`fastq2usam` can only output sam-format. You must install `samtools` to 'pipe' the output of `fastq2usam` into a bam-file through `samtools`.**
 
+## Install
+- Download compiled binary from: https://github.com/lutrarutra/fastq2usam/releases
+
 ## Build
 ```sh
 git clone https://github.com/lutrarutra/fastq2usam
