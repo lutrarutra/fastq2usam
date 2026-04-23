@@ -18,23 +18,23 @@ jobs:
         include:
           - os: ubuntu-latest
             target: x86_64-unknown-linux-musl
-            binary_name: fastq2ubam
-            asset_name: fastq2ubam-linux-x86_64
+            binary_name: fastq2usam
+            asset_name: fastq2usam-linux-x86_64
 
           - os: macos-latest
             target: x86_64-apple-darwin
-            binary_name: fastq2ubam
-            asset_name: fastq2ubam-macos-x86_64
+            binary_name: fastq2usam
+            asset_name: fastq2usam-macos-x86_64
 
           - os: macos-latest
             target: aarch64-apple-darwin
-            binary_name: fastq2ubam
-            asset_name: fastq2ubam-macos-arm64
+            binary_name: fastq2usam
+            asset_name: fastq2usam-macos-arm64
 
           - os: windows-latest
             target: x86_64-pc-windows-msvc
-            binary_name: fastq2ubam.exe
-            asset_name: fastq2ubam-windows-x86_64.exe
+            binary_name: fastq2usam.exe
+            asset_name: fastq2usam-windows-x86_64.exe
 
     steps:
       - name: Checkout Code
