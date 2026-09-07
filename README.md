@@ -46,7 +46,7 @@ fastq2ubam \
     --sample "MySample" \
     --seq "r2" \
     --tag "CB:r1[0:16]" \
-    --tag "MI:r2[[16:26]" \
+    --tag "MI:r2[16:26]" \
     | samtools view -@ 2 -b > unaligned.bam
 ```
 - Extract the cDNA from R1. Create a Cell Barcode (CB) by concatenating Read 2, Index 1 (reverse complemented), and the first 8 bases of Index 2.
