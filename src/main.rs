@@ -129,7 +129,7 @@ impl Expr {
     fn parse(input: &str) -> Result<Self, String> {
         lazy_static! {
             static ref RE: Regex =
-                Regex::new(r"^(?i)(?P<src>r[12]|i[12]|q[12]|qr[12]|qi[12])(?:\[(?P<start>\d+)?(?::(?P<end>\d+))?\])?(?:\[(?P<mod>rc|rev)\])?$")
+                Regex::new(r"^(?i)(?P<src>r[12]|i[12]|q[12]|qr[12]|qi[12])(?:\[(?P<start>\d+)?(?::(?P<end>\d+)?)?\])?(?:\[(?P<mod>rc|rev)\])?$")
                     .unwrap();
         }
 
